@@ -5,7 +5,6 @@ Built as a physical hardware model **and** as a full software simulation in **Pr
 
 **Author:** Ali Waqar Zafar · AP Lab, 5th Semester
 
-![Hardware model](Rain_Detector_Labelled.png)
 
 ---
 
@@ -32,7 +31,7 @@ Built as a physical hardware model **and** as a full software simulation in **Pr
 
 ### 2. Proteus simulation
 
-![Labelled Proteus circuit](docs/Rain_Detector_Labelled.png)
+![Labelled Proteus circuit](Rain_Detector_Labelled.png)
 
 | Component | Proteus part name | Role |
 |---|---|---|
