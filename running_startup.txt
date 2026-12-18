@@ -1,0 +1,10 @@
+Part 7: Run it
+At the bottom-left corner of the window are four buttons: ▶ Play, ▶| Step, ⏸ Pause and ■ Stop.
+Click ▶ Play.
+The LCD should show RAIN DETECTOR / Starting..., then NO RAIN / WINDOW OPEN.
+To make it "rain": the potentiometer shows small arrow buttons while the simulation runs. Click and hold the arrow that turns it up. It takes many clicks.
+Once you pass about the middle, the LCD shows RAIN DETECTED - / WINDOW CLOSED, the servo arm turns to 90°, and the buzzer sounds for 3 seconds. Turn on your PC speakers to hear it.
+To stop the rain: turn the pot back down. The LCD shows DRY - WAITING / OPEN IN 10 s and counts down. At 0, the window opens again.
+Click ■ Stop when you're done.
+
+If turning "up" makes it go dry instead, it's just reversed. Stop the simulation and swap the two end wires of the potentiometer.
