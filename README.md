@@ -5,7 +5,7 @@ Built as a physical hardware model **and** as a full software simulation in **Pr
 
 **Author:** Ali Waqar Zafar · AP Lab, 5th Semester
 
-![Hardware model](docs/hardware.jpg)
+![Hardware model](Rain_Detector_Labelled.png)
 
 ---
 
